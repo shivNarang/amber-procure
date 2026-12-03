@@ -114,7 +114,7 @@ def write_po_with_switchgear(vendor: str, lead_weeks: float, submittal_status: s
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader()
         w.writerows(rows)
-    return str(out)
+    return str(out.relative_to(ROOT))
 
 
 async def main() -> None:
@@ -168,7 +168,7 @@ async def main() -> None:
         out = ROOT / "runs" / "report.html"
         out.write_text(render([bids, comp, base], "Project Alpha · 480 V switchgear package review"))
         print(f"\n{DIM}Every call is logged in runs/log.jsonl; full JSON results in runs/<run_id>.json{X}")
-        print(f"{B}Report for the project manager: {out}{X}")
+        print(f"{B}Report for the project manager: {out.relative_to(ROOT)}{X}")
 
 
 if __name__ == "__main__":

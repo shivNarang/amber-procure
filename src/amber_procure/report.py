@@ -23,12 +23,21 @@ th{font-weight:600;color:var(--mute);font-size:12px;text-transform:uppercase;let
 .missing,.unclear,.not_mentioned,.high,.medium,.optional_adder{background:#fff4e5;color:var(--warn)}
 .cite{color:var(--mute);font-size:12px}.cite q{font-style:italic}.rec{border-left:4px solid var(--ok)}.review{border-left:4px solid var(--warn)}
 .kpis{display:flex;gap:12px;flex-wrap:wrap}.kpi{flex:1;min-width:150px}.kpi b{display:block;font-size:22px}.kpi span{color:var(--mute);font-size:13px}
-ul{margin:6px 0;padding-left:20px}.meta{color:var(--mute);font-size:12px}
+ul{margin:6px 0;padding-left:20px}td.nw{white-space:nowrap}.meta{color:var(--mute);font-size:12px}
 """
 
 
 def e(x: Any) -> str:
     return html.escape("" if x is None else str(x))
+
+
+def clip(text: Any, n: int) -> str:
+    """Shorten at a word boundary, with an ellipsis, never mid-word."""
+    t = "" if text is None else str(text)
+    if len(t) <= n:
+        return t
+    cut = t[:n].rsplit(" ", 1)[0].rstrip(",;:·-")
+    return cut + "…"
 
 
 def money(v: Any) -> str:
@@ -39,7 +48,7 @@ def cite(refs: list[dict]) -> str:
     out = []
     for r in refs[:2]:
         mark = "" if r.get("verified") else " ⚠ unverified"
-        out.append(f'<div class="cite">{e(r["doc_id"])} · {e(r["locator"])}{mark}: <q>{e(r["quote"][:140])}</q></div>')
+        out.append(f'<div class="cite">{e(r["doc_id"])} · {e(r["locator"])}{mark}: <q>{e(clip(r["quote"], 160))}</q></div>')
     return "".join(out)
 
 
@@ -70,7 +79,7 @@ def bids_section(r: dict) -> str:
         h.append(f"<tr><td>{e(row['scope_id'])} {e(row['description'])}</td>")
         for b in bids:
             c = next(c for c in b["scope"] if c["scope_id"] == row["scope_id"])
-            adj = "" if c["status"] == "included" else f'<div class="cite">+{money(c["adjustment"])} {e(c["adjustment_basis"][:70])}</div>'
+            adj = "" if c["status"] == "included" else f'<div class="cite">+{money(c["adjustment"])} {e(c["adjustment_basis"])}</div>'
             own = [x for x in c["refs"] if x["doc_id"] == b["doc_id"]]
             h.append(f'<td><span class="pill {e(c["status"])}">{e(c["status"].replace("_", " "))}</span>{adj}{cite(own[:1])}</td>')
         h.append("</tr>")
@@ -101,7 +110,7 @@ def compliance_section(r: dict) -> str:
     order = {"deviates": 0, "missing": 1, "unclear": 2, "complies": 3}
     for i in sorted(res["items"], key=lambda i: (order[i["status"]], i["section"])):
         chk = f'<div class="cite">code check: {e(i["numeric_check"])}</div>' if i.get("numeric_check") else ""
-        h.append(f'<tr><td>{e(i["section"])}</td><td><b>{e(i["parameter"])}</b><div class="cite">{e(i["requirement"][:120])}</div></td>'
+        h.append(f'<tr><td>{e(i["section"])}</td><td><b>{e(i["parameter"])}</b><div class="cite">{e(clip(i["requirement"], 160))}</div></td>'
                  f'<td><span class="pill {e(i["status"])}">{e(i["status"])}</span><div class="cite">{e(i["criticality"])} · conf {i["confidence"]}</div></td>'
                  f'<td>{e(i["submitted_value"] or "—")}{chk}</td><td>{cite(i["spec_refs"][:1])}{cite(i["submittal_refs"][:1])}</td></tr>')
     h.append("</table></div>")
@@ -115,11 +124,11 @@ def risk_section(r: dict) -> str:
     h = ["<h2>3 · Delivery risk</h2>", meta(r), f'<div class="meta">{e(res.get("method", ""))}</div>']
     h.append('<div class="card"><table><tr><th>#</th><th>Item</th><th>Risk</th><th>Need on site</th><th>Arrival range</th><th class="num">Slack</th><th>Why · what to do</th></tr>')
     for i in res["items"]:
-        rng = " → ".join(i["arrival_range"]) if i["arrival_range"] else "unknown"
+        rng_html = " →<br>".join(e(x) for x in i["arrival_range"]) if i["arrival_range"] else "unknown"
         slack = "?" if i["slack_days"] is None else f'{i["slack_days"]} d'
         h.append(f'<tr><td>{i["rank"]}</td><td><b>{e(i["equipment_tag"])}</b><div class="cite">{e(i["item"])} · {e(i["vendor"])} · {e(i["po_number"])}</div></td>'
                  f'<td><span class="pill {e(i["risk_level"])}">{e(i["risk_level"])}</span><div class="cite">score {i["risk_score"]} · conf {i["confidence"]}</div></td>'
-                 f'<td>{e(i["need_on_site"] or "?")}</td><td>{e(rng)}</td><td class="num">{slack}</td>'
+                 f'<td class="nw">{e(i["need_on_site"] or "?")}</td><td class="nw">{rng_html}</td><td class="num nw">{slack}</td>'
                  f'<td>{e(i["drivers"][0] if i["drivers"] else "")}<div class="cite">→ {e(i["recommended_actions"][0])}</div>{cite(i["refs"][:2])}</td></tr>')
     h.append("</table></div>")
     return "".join(h) + review_box(r)
