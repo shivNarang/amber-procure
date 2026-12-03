@@ -1,6 +1,6 @@
 # Amber Procure: procurement specialists Amber can trust
 
-**Kaya AI Grand Challenge, Track 03: Vertical Agents.** This is a suite of procurement specialist agents served over **MCP**.
+**Kaya AI Grand Challenge, Track 03: Vertical Agents · Team LLM Wrapper (Shiv Narang, Tanishq Mandhane, IIT Bombay) · Students division.** This is a suite of procurement specialist agents served over **MCP**.
 Each one does a single job deeply, returns structured JSON with **verified citations and confidence scores**, and hands its
 output to the next agent.
 
