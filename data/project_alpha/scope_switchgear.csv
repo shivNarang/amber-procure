@@ -1,0 +1,11 @@
+scope_id,description,notes
+S01,Switchboard lineup SWGR-1A: 4000 A main bus 480Y/277 V 100 kA,per spec 26 24 13
+S02,Switchboard lineup SWGR-1B: 4000 A main bus 480Y/277 V 100 kA (2N redundant side),per spec 26 24 13
+S03,Power metering on all mains and feeders with Modbus TCP to EPMS,spec 2.5
+S04,Arc energy reducing maintenance switch (ERMS) on all main breakers,NEC 240.87
+S05,Witnessed factory acceptance test (FAT),spec 3.1
+S06,Freight to jobsite (FOB jobsite) and offloading supervision,
+S07,Field startup and commissioning support (NETA acceptance testing support),spec 3.3
+S08,Spare parts: one spare breaker per frame size,spec 2.10
+S09,Owner training: 8 hours on site,spec 3.4
+S10,Extended warranty: 5 years parts and labor,spec 1.7

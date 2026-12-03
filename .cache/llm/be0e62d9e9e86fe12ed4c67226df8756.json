@@ -1,0 +1,113 @@
+{
+ "model": "qwen3:8b",
+ "response": {
+  "vendor_name": "RIDGELINE ELECTRIC SUPPLY PVT LTD",
+  "vendor_name_quote": "RIDGELINE ELECTRIC SUPPLY PVT LTD",
+  "base_price": 1585000,
+  "currency": "USD",
+  "base_price_quote": "$1,585,000",
+  "valid_until": "2027-01-10",
+  "valid_until_quote": "Validity: 45 days.",
+  "lead_time_weeks_min": 44,
+  "lead_time_weeks_max": 48,
+  "lead_time_quote": "Delivery: 44-48 weeks from receipt of approved drawings.",
+  "scope": [
+   {
+    "scope_id": "S01",
+    "status": "included",
+    "price": 781000,
+    "quote": "Switchboard SWGR-1A ...................................... $781,000",
+    "note": ""
+   },
+   {
+    "scope_id": "S02",
+    "status": "included",
+    "price": 781000,
+    "quote": "Switchboard SWGR-1B ...................................... $781,000",
+    "note": ""
+   },
+   {
+    "scope_id": "S03",
+    "status": "excluded",
+    "price": null,
+    "quote": "Metering and power monitoring (by EPMS contractor)",
+    "note": ""
+   },
+   {
+    "scope_id": "S04",
+    "status": "included",
+    "price": null,
+    "quote": "arc energy reducing maintenance switches",
+    "note": ""
+   },
+   {
+    "scope_id": "S05",
+    "status": "included",
+    "price": 18000,
+    "quote": "Witnessed factory acceptance test (2 days) ............... $18,000",
+    "note": ""
+   },
+   {
+    "scope_id": "S06",
+    "status": "excluded",
+    "price": null,
+    "quote": "Freight and unloading by buyer.",
+    "note": ""
+   },
+   {
+    "scope_id": "S07",
+    "status": "not_mentioned",
+    "price": null,
+    "quote": null,
+    "note": ""
+   },
+   {
+    "scope_id": "S08",
+    "status": "excluded",
+    "price": null,
+    "quote": "Spare parts",
+    "note": ""
+   },
+   {
+    "scope_id": "S09",
+    "status": "included",
+    "price": 5000,
+    "quote": "Owner training (one day, 8 hours) ......................... $5,000",
+    "note": ""
+   },
+   {
+    "scope_id": "S10",
+    "status": "excluded",
+    "price": null,
+    "quote": "Warranty: 12 months from commissioning.",
+    "note": ""
+   }
+  ],
+  "qualifications": [
+   {
+    "text": "FOB factory, Chakan",
+    "quote": "Prices are FOB factory, Chakan. Freight and unloading by buyer.",
+    "category": "commercial",
+    "risk": "high"
+   },
+   {
+    "text": "Validity: 45 days",
+    "quote": "Validity: 45 days.",
+    "category": "commercial",
+    "risk": "high"
+   },
+   {
+    "text": "Payment terms: 20% advance, 70% against dispatch documents, 10% after commissioning",
+    "quote": "Payment: 20% advance, 70% against dispatch documents, 10% after commissioning.",
+    "category": "payment",
+    "risk": "medium"
+   },
+   {
+    "text": "Warranty: 12 months from commissioning",
+    "quote": "Warranty: 12 months from commissioning.",
+    "category": "warranty",
+    "risk": "medium"
+   }
+  ]
+ }
+}

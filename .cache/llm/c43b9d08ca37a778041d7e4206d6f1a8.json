@@ -1,0 +1,107 @@
+{
+ "model": "qwen3:8b",
+ "response": {
+  "vendor_name": "CRESTPOINT SWITCHGEAR CO.",
+  "vendor_name_quote": "CRESTPOINT SWITCHGEAR CO.",
+  "base_price": 1689000,
+  "currency": "USD",
+  "base_price_quote": "BASE PRICE: $1,689,000 (USD)",
+  "valid_until": "2026-11-21",
+  "valid_until_quote": "Firm price, valid 60 days from proposal date.",
+  "lead_time_weeks_min": 34,
+  "lead_time_weeks_max": 36,
+  "lead_time_quote": "Shipment 34-36 weeks after approval.",
+  "scope": [
+   {
+    "scope_id": "S01",
+    "status": "included",
+    "price": null,
+    "quote": "Switchboards SWGR-1A and SWGR-1B, 4000 A, 480Y/277 V, 100 kA, ERMS on all mains",
+    "note": ""
+   },
+   {
+    "scope_id": "S02",
+    "status": "not_mentioned",
+    "price": null,
+    "quote": null,
+    "note": "SWGR-1B is mentioned in the base scope as part of SWGR-1A and SWGR-1B, but no separate details are provided."
+   },
+   {
+    "scope_id": "S03",
+    "status": "included",
+    "price": 88000,
+    "quote": "Metering: power meters on all mains and feeders with Modbus TCP, priced at $88,000 within base",
+    "note": ""
+   },
+   {
+    "scope_id": "S04",
+    "status": "included",
+    "price": null,
+    "quote": "Switchboards SWGR-1A and SWGR-1B, 4000 A, 480Y/277 V, 100 kA, ERMS on all mains",
+    "note": "ERMS on all mains is explicitly mentioned."
+   },
+   {
+    "scope_id": "S05",
+    "status": "included",
+    "price": null,
+    "quote": "Witnessed factory acceptance test at our Vadodara plant",
+    "note": ""
+   },
+   {
+    "scope_id": "S06",
+    "status": "included",
+    "price": 14500,
+    "quote": "Freight to jobsite, priced at $14,500 within base, with offloading supervision",
+    "note": ""
+   },
+   {
+    "scope_id": "S07",
+    "status": "included",
+    "price": 41000,
+    "quote": "Startup and commissioning support including NETA acceptance testing support, priced at $41,000 within base",
+    "note": ""
+   },
+   {
+    "scope_id": "S08",
+    "status": "optional_adder",
+    "price": 12800,
+    "quote": "Spare parts kit (one spare breaker per frame size): add $12,800",
+    "note": ""
+   },
+   {
+    "scope_id": "S09",
+    "status": "included",
+    "price": null,
+    "quote": "Owner training: 8 hours on site",
+    "note": ""
+   },
+   {
+    "scope_id": "S10",
+    "status": "included",
+    "price": null,
+    "quote": "Warranty: 5 years parts and labor",
+    "note": ""
+   }
+  ],
+  "qualifications": [
+   {
+    "text": "Firm price, valid 60 days from proposal date.",
+    "quote": "Firm price, valid 60 days from proposal date.",
+    "category": "commercial",
+    "risk": "medium"
+   },
+   {
+    "text": "Seller's total liability for delay is limited to 0.5% of the contract value; liquidated damages are excluded.",
+    "quote": "Seller's total liability for delay is limited to 0.5% of the contract value; liquidated damages are excluded.",
+    "category": "legal",
+    "risk": "high"
+   },
+   {
+    "text": "Payment: 10% advance, 80% on delivery, 10% after startup.",
+    "quote": "Payment: 10% advance, 80% on delivery, 10% after startup.",
+    "category": "payment",
+    "risk": "medium"
+   }
+  ]
+ }
+}

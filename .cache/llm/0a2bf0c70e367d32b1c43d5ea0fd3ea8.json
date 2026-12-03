@@ -1,0 +1,119 @@
+{
+ "model": "qwen3:8b",
+ "response": {
+  "vendor_name": "NORTHWIND POWER SYSTEMS",
+  "vendor_name_quote": "# NORTHWIND POWER SYSTEMS (fictional company - sample data)",
+  "base_price": 1642000,
+  "currency": "USD",
+  "base_price_quote": "$1,642,000",
+  "valid_until": "2026-12-17",
+  "valid_until_quote": "This proposal is valid for 30 days.",
+  "lead_time_weeks_min": 30,
+  "lead_time_weeks_max": 34,
+  "lead_time_quote": "Lead time: 30 to 34 weeks after approved submittals.",
+  "scope": [
+   {
+    "scope_id": "S01",
+    "status": "included",
+    "price": null,
+    "quote": "SWGR-1A switchboard lineup, 4000 A tin-plated copper bus, 480Y/277 V, 100 kA fully rated, draw-out LSIG mains with ERMS",
+    "note": ""
+   },
+   {
+    "scope_id": "S02",
+    "status": "included",
+    "price": null,
+    "quote": "SWGR-1B switchboard lineup, identical to SWGR-1A",
+    "note": ""
+   },
+   {
+    "scope_id": "S03",
+    "status": "included",
+    "price": 96000,
+    "quote": "Power metering package (24 meters), Modbus TCP gateway",
+    "note": ""
+   },
+   {
+    "scope_id": "S04",
+    "status": "included",
+    "price": null,
+    "quote": "SWGR-1A switchboard lineup, 4000 A tin-plated copper bus, 480Y/277 V, 100 kA fully rated, draw-out LSIG mains with ERMS",
+    "note": "ERMS included in SWGR-1A"
+   },
+   {
+    "scope_id": "S05",
+    "status": "excluded",
+    "price": null,
+    "quote": "Factory witness testing is excluded; standard production tests per UL 891 only.",
+    "note": ""
+   },
+   {
+    "scope_id": "S06",
+    "status": "included",
+    "price": null,
+    "quote": "Freight: FOB jobsite, freight included. Offloading by others with our supervision.",
+    "note": ""
+   },
+   {
+    "scope_id": "S07",
+    "status": "optional_adder",
+    "price": 38500,
+    "quote": "Field startup and commissioning support, including NETA acceptance testing support: add $38,500",
+    "note": ""
+   },
+   {
+    "scope_id": "S08",
+    "status": "included",
+    "price": 11200,
+    "quote": "Spare breakers, one per frame size",
+    "note": ""
+   },
+   {
+    "scope_id": "S09",
+    "status": "included",
+    "price": null,
+    "quote": "Owner training, 8 hours on site",
+    "note": ""
+   },
+   {
+    "scope_id": "S10",
+    "status": "optional_adder",
+    "price": 46000,
+    "quote": "Extended warranty to 5 years parts and labor: add $46,000",
+    "note": ""
+   }
+  ],
+  "qualifications": [
+   {
+    "text": "Standard warranty is 18 months from shipment or 12 months from energization, whichever occurs first.",
+    "quote": "Standard warranty is 18 months from shipment or 12 months from energization, whichever occurs first.",
+    "category": "warranty",
+    "risk": "medium"
+   },
+   {
+    "text": "Factory witness testing is excluded.",
+    "quote": "Factory witness testing is excluded; standard production tests per UL 891 only.",
+    "category": "technical",
+    "risk": "medium"
+   },
+   {
+    "text": "Copper and steel prices are subject to escalation based on the COMEX index at time of release for fabrication.",
+    "quote": "Copper and steel prices are subject to escalation based on the COMEX index at time of release for fabrication.",
+    "category": "price_escalation",
+    "risk": "high"
+   },
+   {
+    "text": "Payment terms: 30% with order, 60% on shipment, 10% net 30 after delivery.",
+    "quote": "Payment terms: 30% with order, 60% on shipment, 10% net 30 after delivery.",
+    "category": "payment",
+    "risk": "medium"
+   },
+   {
+    "text": "This proposal is valid for 30 days.",
+    "quote": "This proposal is valid for 30 days.",
+    "category": "schedule",
+    "risk": "low"
+   }
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+activity_id,activity_name,equipment_tag,start_date,finish_date,total_float_days,critical
+A1010,Set and terminate automatic transfer switch ATS-1,ATS-1,2027-01-11,2027-01-22,12,N
+A1020,Install busway duct BD-1 level 2,BD-1,2027-03-01,2027-03-19,25,N
+A1030,Set generator GEN-1 and fuel system,GEN-1,2027-04-12,2027-04-30,0,Y
+A1040,Set medium-voltage transformer TX-1,TX-1,2027-05-03,2027-05-14,0,Y
+A1050,Set PDUs data hall 1,PDU-1,2027-05-03,2027-05-21,30,N
+A1060,Set UPS-1A modules and batteries,UPS-1A,2027-05-17,2027-06-04,0,Y
+A1070,Set air-cooled chiller CH-1 on roof,CH-1,2027-06-01,2027-06-11,20,N
+A1080,Install fire alarm control panel,FACP-01,2027-02-08,2027-02-19,15,N
+A1090,Set CRAH units data hall 1,CRAH-1,2027-03-15,2027-03-26,18,N
+A1035,Set and terminate switchboards SWGR-1A and SWGR-1B,SWGR-1A,2027-09-20,2027-10-08,0,Y
+A1100,Integrated systems test (IST),,2027-11-01,2027-11-26,0,Y

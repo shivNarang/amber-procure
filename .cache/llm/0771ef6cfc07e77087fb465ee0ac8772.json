@@ -1,0 +1,139 @@
+{
+ "model": "qwen3:8b",
+ "response": {
+  "requirements": [
+   {
+    "section": "1.6",
+    "parameter": "Compressor warranty",
+    "text": "Compressor warranty: 5 years parts and labor from startup.",
+    "quote": "Compressor warranty: 5 years parts and labor from startup.",
+    "operator": "=",
+    "value": 5,
+    "unit": "years",
+    "value_text": null,
+    "criticality": "major"
+   },
+   {
+    "section": "2.1",
+    "parameter": "Net cooling capacity",
+    "text": "Net cooling capacity: not less than 500 tons per chiller at 95 F entering air, 44 F leaving water.",
+    "quote": "Net cooling capacity: not less than 500 tons per chiller at 95 F entering air, 44 F leaving water.",
+    "operator": ">=",
+    "value": 500,
+    "unit": "tons",
+    "value_text": null,
+    "criticality": "critical"
+   },
+   {
+    "section": "2.1",
+    "parameter": "Full-load efficiency",
+    "text": "Full-load efficiency: not more than 1.15 kW/ton.",
+    "quote": "Full-load efficiency: not more than 1.15 kW/ton.",
+    "operator": "<=",
+    "value": 1.15,
+    "unit": "kW/ton",
+    "value_text": null,
+    "criticality": "major"
+   },
+   {
+    "section": "2.1",
+    "parameter": "IPLV",
+    "text": "IPLV: not less than 16.0 EER.",
+    "quote": "IPLV: not less than 16.0 EER.",
+    "operator": ">=",
+    "value": 16.0,
+    "unit": "EER",
+    "value_text": null,
+    "criticality": "major"
+   },
+   {
+    "section": "2.2",
+    "parameter": "Refrigerant",
+    "text": "Refrigerant: R-513A or R-1234ze only. HFC-134a is not acceptable.",
+    "quote": "Refrigerant: R-513A or R-1234ze only. HFC-134a is not acceptable.",
+    "operator": "in",
+    "value": null,
+    "unit": null,
+    "value_text": "R-513A or R-1234ze",
+    "criticality": "critical"
+   },
+   {
+    "section": "2.2",
+    "parameter": "Sound pressure level",
+    "text": "Sound pressure level: not more than 78 dBA at 30 ft, measured per AHRI 370.",
+    "quote": "Sound pressure level: not more than 78 dBA at 30 ft, measured per AHRI 370.",
+    "operator": "<=",
+    "value": 78,
+    "unit": "dBA",
+    "value_text": null,
+    "criticality": "major"
+   },
+   {
+    "section": "2.3",
+    "parameter": "Power supply",
+    "text": "Power supply: 460 V, 3 phase, 60 Hz, single point connection.",
+    "quote": "Power supply: 460 V, 3 phase, 60 Hz, single point connection.",
+    "operator": "=",
+    "value": 460,
+    "unit": "V",
+    "value_text": "3 phase, 60 Hz, single point connection",
+    "criticality": "critical"
+   },
+   {
+    "section": "2.3",
+    "parameter": "Short-circuit current rating",
+    "text": "Short-circuit current rating: not less than 65 kA.",
+    "quote": "Short-circuit current rating: not less than 65 kA.",
+    "operator": ">=",
+    "value": 65,
+    "unit": "kA",
+    "value_text": null,
+    "criticality": "critical"
+   },
+   {
+    "section": "2.4",
+    "parameter": "BACnet/IP communication interface",
+    "text": "Provide a BACnet/IP communication interface to the building management system.",
+    "quote": "Provide a BACnet/IP communication interface to the building management system.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": "BACnet/IP communication interface",
+    "criticality": "major"
+   },
+   {
+    "section": "2.5",
+    "parameter": "Ambient temperature operating range",
+    "text": "Chillers shall operate down to an ambient temperature of 0 F without additional field-installed equipment.",
+    "quote": "Chillers shall operate down to an ambient temperature of 0 F without additional field-installed equipment.",
+    "operator": ">=",
+    "value": 0,
+    "unit": "F",
+    "value_text": null,
+    "criticality": "critical"
+   },
+   {
+    "section": "2.6",
+    "parameter": "Condenser coils corrosion protection",
+    "text": "Condenser coils shall have factory-applied e-coat corrosion protection.",
+    "quote": "Condenser coils shall have factory-applied e-coat corrosion protection.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": "factory-applied e-coat corrosion protection",
+    "criticality": "major"
+   },
+   {
+    "section": "3.1",
+    "parameter": "Factory performance test",
+    "text": "Witnessed factory performance test per AHRI 550/590 for one unit.",
+    "quote": "Witnessed factory performance test per AHRI 550/590 for one unit.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": "AHRI 550/590 for one unit",
+    "criticality": "critical"
+   }
+  ]
+ }
+}

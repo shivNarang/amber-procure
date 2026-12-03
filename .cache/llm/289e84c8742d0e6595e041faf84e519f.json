@@ -1,0 +1,74 @@
+{
+ "model": "qwen3:8b",
+ "response": {
+  "vendor_name": "FROSTLINE MECHANICAL",
+  "vendor_name_quote": "FROSTLINE MECHANICAL EQUIPMENT",
+  "base_price": 1240000,
+  "currency": "USD",
+  "base_price_quote": "$1,240,000",
+  "valid_until": "31 December 2026",
+  "valid_until_quote": "valid through 31 December 2026",
+  "lead_time_weeks_min": 22,
+  "lead_time_weeks_max": 24,
+  "lead_time_quote": "Shipping: 22-24 weeks after release.",
+  "scope": [
+   {
+    "scope_id": "C01",
+    "status": "included",
+    "price": 1240000,
+    "quote": "Two chillers with controls and BACnet/IP card ............. included",
+    "note": ""
+   },
+   {
+    "scope_id": "C02",
+    "status": "optional_adder",
+    "price": null,
+    "quote": "Option A - Sound attenuation package ....................... add $36,000",
+    "note": ""
+   },
+   {
+    "scope_id": "C03",
+    "status": "included",
+    "price": 1240000,
+    "quote": "Two chillers with controls and BACnet/IP card ............. included",
+    "note": ""
+   },
+   {
+    "scope_id": "C04",
+    "status": "included",
+    "price": 18000,
+    "quote": "Factory startup services ................................... $18,000 (included)",
+    "note": ""
+   },
+   {
+    "scope_id": "C05",
+    "status": "included",
+    "price": 9500,
+    "quote": "Freight to jobsite ......................................... $9,500 (included)",
+    "note": ""
+   },
+   {
+    "scope_id": "C06",
+    "status": "optional_adder",
+    "price": null,
+    "quote": "Option B - Extended 5-year compressor warranty (parts and labor) ... add $28,000",
+    "note": ""
+   },
+   {
+    "scope_id": "C07",
+    "status": "optional_adder",
+    "price": null,
+    "quote": "Option C - Witnessed factory performance test .............. add $15,000",
+    "note": ""
+   }
+  ],
+  "qualifications": [
+   {
+    "text": "Prices are subject to adjustment for any new tariffs or duties imposed after quote date.",
+    "quote": "Note: Prices are subject to adjustment for any new tariffs or duties imposed after quote date.",
+    "category": "price_escalation",
+    "risk": "high"
+   }
+  ]
+ }
+}

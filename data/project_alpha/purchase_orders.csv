@@ -1,0 +1,10 @@
+po_number,equipment_tag,item_description,vendor,order_date,submittal_status,submittal_approved_date,quoted_lead_time_weeks,promised_ship_date,transit_days,last_vendor_update,po_status
+PO-1001,GEN-1,2.5 MW diesel generator with enclosure,Harborline Power (fictional),2026-05-20,approved,2026-06-10,40,2027-03-20,10,2026-11-25,in production
+PO-1002,UPS-1A,1250 kVA UPS modules with Li-ion batteries,Voltcrest Systems (fictional),2026-10-28,pending,,26,,7,2026-11-20,awaiting submittal approval
+PO-1003,CH-1,500 ton air-cooled chiller,Polarline Cooling (fictional),2026-09-15,rejected,,30,,14,2026-11-26,awaiting resubmittal
+PO-1004,PDU-1,300 kVA power distribution units (6),Gridform Electrical (fictional),2026-08-01,approved,2026-09-05,18,2027-02-15,5,2026-11-30,in production
+PO-1005,ATS-1,4000 A automatic transfer switch,Northgate Controls (fictional),2026-06-01,approved,2026-07-01,16,2026-11-20,5,2026-10-15,in production
+PO-1006,BD-1,4000 A busway duct,Linewise Busway (fictional),2026-08-20,approved,2026-10-01,16,,5,2026-11-29,in production
+PO-1007,CRAH-1,Computer room air handlers (8),Airvane Systems (fictional),2026-04-10,approved,2026-05-02,22,2026-11-02,6,2026-11-10,delivered
+PO-1008,TX-1,2500 kVA medium-voltage transformer,Ferrocore Transformers (fictional),2026-04-15,approved,2026-05-01,52,2027-05-10,14,2026-11-28,in production
+PO-1009,FACP-1,Fire alarm control panel,Signalpoint Life Safety (fictional),2026-10-05,approved,2026-11-02,10,2027-01-15,4,2026-11-18,in production

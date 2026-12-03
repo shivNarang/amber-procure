@@ -1,0 +1,32 @@
+{
+  "case": "project_beta",
+  "notes": "Second, unseen case (different equipment, formats and traps) to show the specialists generalize. Hand-labelled.",
+  "bid_leveling": {
+    "scope_csv": "data/project_beta/scope_chillers.csv",
+    "bids": ["data/project_beta/bids/boreal_climate_proposal.md", "data/project_beta/bids/frostline_mechanical_quote.txt"],
+    "weeks_available": 25,
+    "budget": 1400000,
+    "expected_winner_contains": "Frostline",
+    "expected_base": {"frostline_mechanical_quote.txt": 1240000, "boreal_climate_proposal.md": 1198000},
+    "expected_leveled": {"frostline_mechanical_quote.txt": 1319000, "boreal_climate_proposal.md": 1240500},
+    "expected_meets_schedule": {"frostline_mechanical_quote.txt": true, "boreal_climate_proposal.md": false},
+    "expected_scope": {
+      "frostline_mechanical_quote.txt": {"C01": "included", "C02": "optional_adder", "C03": "included", "C04": "included", "C05": "included", "C06": "optional_adder", "C07": "optional_adder"},
+      "boreal_climate_proposal.md": {"C01": "included", "C02": "included", "C03": "gap", "C04": "gap", "C05": "gap", "C06": "included", "C07": "gap"}
+    },
+    "expected_high_risk_qualifications": {
+      "frostline_mechanical_quote.txt": ["tariff"]
+    }
+  },
+  "spec_compliance": {
+    "spec": "data/project_beta/spec_23_64_23_air_cooled_chillers.md",
+    "submittals": ["data/project_beta/submittals/frostline_chiller_submittal.txt"],
+    "expected_action": "Revise and Resubmit",
+    "expected_by_section": {
+      "1.6.A": "deviates", "2.1.A": "deviates", "2.1.B": "complies", "2.1.C": "complies",
+      "2.2.A": "deviates", "2.2.B": "deviates", "2.3.A": "complies", "2.3.B": "complies",
+      "2.4.A": "complies", "2.5.A": "complies", "2.6.A": "missing"
+    },
+    "optional_sections": {"3.1.A": "missing"}
+  }
+}

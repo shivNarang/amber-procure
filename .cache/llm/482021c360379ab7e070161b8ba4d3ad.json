@@ -1,0 +1,80 @@
+{
+ "model": "qwen3:8b",
+ "response": {
+  "vendor_name": "Boreal Climate Systems",
+  "vendor_name_quote": "Boreal Climate Systems (fictional company - sample data)",
+  "base_price": 1198000,
+  "currency": "USD",
+  "base_price_quote": "$1,198,000",
+  "valid_until": "30 days",
+  "valid_until_quote": "Valid 30 days.",
+  "lead_time_weeks_min": 26,
+  "lead_time_weeks_max": 26,
+  "lead_time_quote": "26 weeks after approved submittals.",
+  "scope": [
+   {
+    "scope_id": "C01",
+    "status": "included",
+    "price": 1198000,
+    "quote": "Two (2) air-cooled chillers, 500 nominal tons each, for CH-1 and CH-2.",
+    "note": ""
+   },
+   {
+    "scope_id": "C02",
+    "status": "included",
+    "price": 41000,
+    "quote": "Includes factory sound attenuation package ($41,000 value, included)",
+    "note": ""
+   },
+   {
+    "scope_id": "C03",
+    "status": "not_mentioned",
+    "price": null,
+    "quote": null,
+    "note": ""
+   },
+   {
+    "scope_id": "C04",
+    "status": "excluded",
+    "price": null,
+    "quote": "Startup by others",
+    "note": ""
+   },
+   {
+    "scope_id": "C05",
+    "status": "excluded",
+    "price": null,
+    "quote": "Freight (prices are FOB factory)",
+    "note": ""
+   },
+   {
+    "scope_id": "C06",
+    "status": "included",
+    "price": 41000,
+    "quote": "Includes ... 5-year compressor warranty, parts and labor.",
+    "note": ""
+   },
+   {
+    "scope_id": "C07",
+    "status": "excluded",
+    "price": null,
+    "quote": "Witnessed factory testing",
+    "note": ""
+   }
+  ],
+  "qualifications": [
+   {
+    "text": "Payment terms",
+    "quote": "50% deposit with order, balance before shipment.",
+    "category": "commercial",
+    "risk": "medium"
+   },
+   {
+    "text": "Validity of offer",
+    "quote": "Valid 30 days.",
+    "category": "schedule",
+    "risk": "medium"
+   }
+  ]
+ }
+}

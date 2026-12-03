@@ -1,0 +1,21 @@
+{
+ "model": "qwen3:8b",
+ "response": {
+  "scope": [
+   {
+    "scope_id": "S07",
+    "status": "not_mentioned",
+    "price": null,
+    "quote": null,
+    "note": "Field startup and commissioning support (NETA acceptance testing support) is not mentioned in the bid."
+   },
+   {
+    "scope_id": "S10",
+    "status": "not_mentioned",
+    "price": null,
+    "quote": null,
+    "note": "Extended warranty: 5 years parts and labor is not mentioned in the bid."
+   }
+  ]
+ }
+}

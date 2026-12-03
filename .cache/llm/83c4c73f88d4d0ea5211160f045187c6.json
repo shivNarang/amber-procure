@@ -1,0 +1,14 @@
+{
+ "model": "qwen3:8b",
+ "response": {
+  "scope": [
+   {
+    "scope_id": "S02",
+    "status": "included",
+    "price": null,
+    "quote": "Switchboards SWGR-1A and SWGR-1B, 4000 A, 480Y/277 V, 100 kA, ERMS on all mains",
+    "note": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+scope_id,description,notes
+C01,Two air-cooled chillers CH-1 and CH-2 at 500 tons each,spec 23 64 23
+C02,Factory sound attenuation package (compressor blankets and low-noise fans),spec 2.2.B
+C03,BACnet/IP communication card for BMS integration,spec 2.4
+C04,Factory-authorized startup,
+C05,Freight to jobsite,
+C06,5-year compressor parts and labor warranty,spec 1.6
+C07,Witnessed factory performance test,spec 3.1

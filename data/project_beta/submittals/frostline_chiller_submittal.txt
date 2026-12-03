@@ -1,0 +1,22 @@
+FROSTLINE MECHANICAL EQUIPMENT (fictional company - sample data)
+Submittal FM-55102-01 | Air-Cooled Screw Chiller FL-AC500 (fictional model) | CH-1, CH-2 | Project Beta
+
+PERFORMANCE DATA (AHRI 550/590 conditions: 95 F ambient, 44 F leaving water)
+  Net capacity ........................... 1,722 kW
+  Full-load efficiency ................... 1.12 kW/ton
+  IPLV ................................... 16.4 EER
+  Refrigerant ............................ R-134a
+  Sound pressure at 30 ft ................ 81 dBA (standard fans)
+
+ELECTRICAL
+  Power supply ........................... 460 V / 3 ph / 60 Hz, single point power
+  SCCR ................................... 65 kA
+
+CONTROLS
+  Communications ......................... BACnet/IP card, factory installed
+
+OPERATING LIMITS
+  Minimum ambient ........................ -18 C with factory low-ambient kit
+
+WARRANTY
+  Compressor ............................. 1 year parts and labor from startup (standard)

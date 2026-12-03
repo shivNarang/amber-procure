@@ -1,0 +1,127 @@
+{
+ "model": "qwen3:8b",
+ "response": {
+  "results": [
+   {
+    "req_id": "R01",
+    "status": "deviates",
+    "submittal_doc_id": "frostline_chiller_submittal.txt",
+    "submittal_quote": "Compressor ............................. 1 year parts and labor from startup (standard)",
+    "submitted_value": 1,
+    "submitted_unit": "year",
+    "submitted_text": "1 year parts and labor from startup (standard)",
+    "explanation": "The submittal states the compressor warranty is 1 year, which deviates from the requirement of 5 years."
+   },
+   {
+    "req_id": "R02",
+    "status": "complies",
+    "submittal_doc_id": "frostline_chiller_submittal.txt",
+    "submittal_quote": "Net capacity ........................... 1,722 kW",
+    "submitted_value": 1722,
+    "submitted_unit": "kW",
+    "submitted_text": "1,722 kW",
+    "explanation": "The net cooling capacity is 1,722 kW, which is greater than the required 500 tons."
+   },
+   {
+    "req_id": "R03",
+    "status": "complies",
+    "submittal_doc_id": "frostline_chiller_submittal.txt",
+    "submittal_quote": "Full-load efficiency ................... 1.12 kW/ton",
+    "submitted_value": 1.12,
+    "submitted_unit": "kW/ton",
+    "submitted_text": "1.12 kW/ton",
+    "explanation": "The full-load efficiency is 1.12 kW/ton, which is less than the required 1.15 kW/ton."
+   },
+   {
+    "req_id": "R04",
+    "status": "complies",
+    "submittal_doc_id": "frostline_chiller_submittal.txt",
+    "submittal_quote": "IPLV ................................... 16.4 EER",
+    "submitted_value": 16.4,
+    "submitted_unit": "EER",
+    "submitted_text": "16.4 EER",
+    "explanation": "The IPLV is 16.4 EER, which is greater than the required 16 EER."
+   },
+   {
+    "req_id": "R05",
+    "status": "deviates",
+    "submittal_doc_id": "frostline_chiller_submittal.txt",
+    "submittal_quote": "Refrigerant ............................ R-134a",
+    "submitted_value": null,
+    "submitted_unit": null,
+    "submitted_text": "R-134a",
+    "explanation": "The submittal specifies R-134a, which is not acceptable as per the requirement."
+   },
+   {
+    "req_id": "R06",
+    "status": "deviates",
+    "submittal_doc_id": "frostline_chiller_submittal.txt",
+    "submittal_quote": "Sound pressure at 30 ft ................ 81 dBA (standard fans)",
+    "submitted_value": 81,
+    "submitted_unit": "dBA",
+    "submitted_text": "81 dBA (standard fans)",
+    "explanation": "The sound pressure level is 81 dBA, which exceeds the required 78 dBA."
+   },
+   {
+    "req_id": "R07",
+    "status": "complies",
+    "submittal_doc_id": "frostline_chiller_submittal.txt",
+    "submittal_quote": "Power supply ........................... 460 V / 3 ph / 60 Hz, single point power",
+    "submitted_value": 460,
+    "submitted_unit": "V",
+    "submitted_text": "460 V / 3 ph / 60 Hz, single point power",
+    "explanation": "The power supply is 460 V, which meets the requirement."
+   },
+   {
+    "req_id": "R08",
+    "status": "complies",
+    "submittal_doc_id": "frostline_chiller_submittal.txt",
+    "submittal_quote": "SCCR ................................... 65 kA",
+    "submitted_value": 65,
+    "submitted_unit": "kA",
+    "submitted_text": "65 kA",
+    "explanation": "The short-circuit current rating is 65 kA, which meets the requirement."
+   },
+   {
+    "req_id": "R09",
+    "status": "complies",
+    "submittal_doc_id": "frostline_chiller_submittal.txt",
+    "submittal_quote": "Communications ......................... BACnet/IP card, factory installed",
+    "submitted_value": null,
+    "submitted_unit": null,
+    "submitted_text": "BACnet/IP card, factory installed",
+    "explanation": "The submittal provides a BACnet/IP communication interface as required."
+   },
+   {
+    "req_id": "R10",
+    "status": "deviates",
+    "submittal_doc_id": "frostline_chiller_submittal.txt",
+    "submittal_quote": "Minimum ambient ........................ -18 C with factory low-ambient kit",
+    "submitted_value": -18,
+    "submitted_unit": "C",
+    "submitted_text": "-18 C with factory low-ambient kit",
+    "explanation": "The minimum ambient temperature is -18 C, which is below the required 0 F (-18 C is equivalent to 0 F)."
+   },
+   {
+    "req_id": "R11",
+    "status": "missing",
+    "submittal_doc_id": "frostline_chiller_submittal.txt",
+    "submittal_quote": null,
+    "submitted_value": null,
+    "submitted_unit": null,
+    "submitted_text": null,
+    "explanation": "The submittal does not mention factory-applied e-coat corrosion protection for condenser coils."
+   },
+   {
+    "req_id": "R12",
+    "status": "complies",
+    "submittal_doc_id": "frostline_chiller_submittal.txt",
+    "submittal_quote": "Witnessed factory performance test per AHRI 550/590 for one unit",
+    "submitted_value": null,
+    "submitted_unit": null,
+    "submitted_text": "Witnessed factory performance test per AHRI 550/590 for one unit",
+    "explanation": "The submittal states that a witnessed factory performance test was conducted per AHRI 550/590 for one unit."
+   }
+  ]
+ }
+}

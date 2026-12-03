@@ -1,0 +1,14 @@
+{
+ "model": "qwen3:8b",
+ "response": {
+  "scope": [
+   {
+    "scope_id": "C03",
+    "status": "not_mentioned",
+    "price": null,
+    "quote": null,
+    "note": "The bid does not mention BACnet/IP communication card for BMS integration."
+   }
+  ]
+ }
+}

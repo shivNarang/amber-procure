@@ -1,0 +1,330 @@
+{
+ "model": "qwen3:8b",
+ "response": {
+  "requirements": [
+   {
+    "section": "1.1",
+    "parameter": "ratings",
+    "text": "Section includes service and distribution switchboards SWGR-1A and SWGR-1B rated 480Y/277 V.",
+    "quote": "Section includes service and distribution switchboards SWGR-1A and SWGR-1B rated 480Y/277 V.",
+    "operator": "=",
+    "value": 480,
+    "unit": "V",
+    "value_text": "Y/277 V"
+   },
+   {
+    "section": "1.1",
+    "parameter": "ratings",
+    "text": "Section includes service and distribution switchboards SWGR-1A and SWGR-1B rated 480Y/277 V.",
+    "quote": "Section includes service and distribution switchboards SWGR-1A and SWGR-1B rated 480Y/277 V.",
+    "operator": "=",
+    "value": 277,
+    "unit": "V",
+    "value_text": "Y/277 V"
+   },
+   {
+    "section": "1.4",
+    "parameter": "product data",
+    "text": "Product data: ratings, dimensions, bus material, breaker and trip unit data, metering data.",
+    "quote": "Product data: ratings, dimensions, bus material, breaker and trip unit data, metering data.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": null,
+    "criticality": "major"
+   },
+   {
+    "section": "1.4",
+    "parameter": "shop drawings",
+    "text": "Shop drawings: front elevations, plan views, one-line diagrams.",
+    "quote": "Shop drawings: front elevations, plan views, one-line diagrams.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": null,
+    "criticality": "major"
+   },
+   {
+    "section": "1.4",
+    "parameter": "seismic qualification certificates",
+    "text": "Seismic qualification certificates.",
+    "quote": "Seismic qualification certificates.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": null,
+    "criticality": "major"
+   },
+   {
+    "section": "1.7",
+    "parameter": "warranty",
+    "text": "Manufacturer's warranty: 5 years parts and labor from date of substantial completion.",
+    "quote": "Manufacturer's warranty: 5 years parts and labor from date of substantial completion.",
+    "operator": "=",
+    "value": 5,
+    "unit": "years",
+    "value_text": "parts and labor"
+   },
+   {
+    "section": "2.2",
+    "parameter": "ratings",
+    "text": "Nominal system voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+    "quote": "Nominal system voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+    "operator": "=",
+    "value": 480,
+    "unit": "V",
+    "value_text": "Y/277 V"
+   },
+   {
+    "section": "2.2",
+    "parameter": "ratings",
+    "text": "Nominal system voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+    "quote": "Nominal system voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+    "operator": "=",
+    "value": 277,
+    "unit": "V",
+    "value_text": "Y/277 V"
+   },
+   {
+    "section": "2.2",
+    "parameter": "ratings",
+    "text": "Nominal system voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+    "quote": "Nominal system voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+    "operator": "=",
+    "value": 60,
+    "unit": "Hz",
+    "value_text": "3-phase, 4-wire"
+   },
+   {
+    "section": "2.2",
+    "parameter": "ratings",
+    "text": "Nominal system voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+    "quote": "Nominal system voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+    "operator": "=",
+    "value": 3,
+    "unit": "phase",
+    "value_text": "3-phase, 4-wire"
+   },
+   {
+    "section": "2.2",
+    "parameter": "ratings",
+    "text": "Nominal system voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+    "quote": "Nominal system voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+    "operator": "=",
+    "value": 4,
+    "unit": "wire",
+    "value_text": "3-phase, 4-wire"
+   },
+   {
+    "section": "2.2",
+    "parameter": "ratings",
+    "text": "Nominal system voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+    "quote": "Nominal system voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+    "operator": "=",
+    "value": 60,
+    "unit": "Hz",
+    "value_text": "3-phase, 4-wire"
+   },
+   {
+    "section": "2.2",
+    "parameter": "ratings",
+    "text": "Main bus continuous current rating: 4000 A.",
+    "quote": "Main bus continuous current rating: 4000 A.",
+    "operator": "=",
+    "value": 4000,
+    "unit": "A",
+    "value_text": null
+   },
+   {
+    "section": "2.2",
+    "parameter": "ratings",
+    "text": "Short-circuit current rating: fully rated, not less than 100 kA RMS symmetrical at 480 V. Series ratings are not acceptable.",
+    "quote": "Short-circuit current rating: fully rated, not less than 100 kA RMS symmetrical at 480 V. Series ratings are not acceptable.",
+    "operator": ">=",
+    "value": 100,
+    "unit": "kA",
+    "value_text": "RMS symmetrical at 480 V"
+   },
+   {
+    "section": "2.2",
+    "parameter": "ratings",
+    "text": "Bus temperature rise shall not exceed 65 degrees C above 40 degrees C ambient.",
+    "quote": "Bus temperature rise shall not exceed 65 degrees C above 40 degrees C ambient.",
+    "operator": "<=",
+    "value": 65,
+    "unit": "degrees C",
+    "value_text": "above 40 degrees C ambient"
+   },
+   {
+    "section": "2.3",
+    "parameter": "bus",
+    "text": "Phase and neutral bus material: tin-plated copper. Aluminum bus is not acceptable.",
+    "quote": "Phase and neutral bus material: tin-plated copper. Aluminum bus is not acceptable.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": "tin-plated copper"
+   },
+   {
+    "section": "2.3",
+    "parameter": "bus",
+    "text": "Phase and neutral bus material: tin-plated copper. Aluminum bus is not acceptable.",
+    "quote": "Phase and neutral bus material: tin-plated copper. Aluminum bus is not acceptable.",
+    "operator": "in",
+    "value": null,
+    "unit": null,
+    "value_text": "Aluminum bus is not acceptable"
+   },
+   {
+    "section": "2.3",
+    "parameter": "bus",
+    "text": "Neutral bus: 100 percent rated.",
+    "quote": "Neutral bus: 100 percent rated.",
+    "operator": "=",
+    "value": 100,
+    "unit": "percent",
+    "value_text": "rated"
+   },
+   {
+    "section": "2.3",
+    "parameter": "bus",
+    "text": "Ground bus: copper, full length of switchboard.",
+    "quote": "Ground bus: copper, full length of switchboard.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": "copper"
+   },
+   {
+    "section": "2.4",
+    "parameter": "main and tie breakers",
+    "text": "Main breakers: low-voltage power circuit breakers, draw-out, electrically operated.",
+    "quote": "Main breakers: low-voltage power circuit breakers, draw-out, electrically operated.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": "low-voltage power circuit breakers, draw-out, electrically operated"
+   },
+   {
+    "section": "2.4",
+    "parameter": "main and tie breakers",
+    "text": "Trip units: microprocessor-based with LSIG (long-time, short-time, instantaneous, ground-fault) functions.",
+    "quote": "Trip units: microprocessor-based with LSIG (long-time, short-time, instantaneous, ground-fault) functions.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": "microprocessor-based with LSIG (long-time, short-time, instantaneous, ground-fault) functions"
+   },
+   {
+    "section": "2.4",
+    "parameter": "main and tie breakers",
+    "text": "Provide arc energy reducing maintenance switch (ERMS) on each main breaker in accordance with NEC 240.87.",
+    "quote": "Provide arc energy reducing maintenance switch (ERMS) on each main breaker in accordance with NEC 240.87.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": "arc energy reducing maintenance switch (ERMS) on each main breaker in accordance with NEC 240.87"
+   },
+   {
+    "section": "2.5",
+    "parameter": "metering",
+    "text": "Provide a power meter on each main and feeder breaker, revenue accuracy class 0.2 per ANSI C12.20.",
+    "quote": "Provide a power meter on each main and feeder breaker, revenue accuracy class 0.2 per ANSI C12.20.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": "power meter on each main and feeder breaker, revenue accuracy class 0.2 per ANSI C12.20"
+   },
+   {
+    "section": "2.5",
+    "parameter": "metering",
+    "text": "Meters shall communicate via Modbus TCP to the electrical power monitoring system (EPMS).",
+    "quote": "Meters shall communicate via Modbus TCP to the electrical power monitoring system (EPMS).",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": "Modbus TCP to the electrical power monitoring system (EPMS)"
+   },
+   {
+    "section": "2.6",
+    "parameter": "enclosure",
+    "text": "Enclosure type: NEMA 1, indoor.",
+    "quote": "Enclosure type: NEMA 1, indoor.",
+    "operator": "=",
+    "value": 1,
+    "unit": "NEMA",
+    "value_text": "indoor"
+   },
+   {
+    "section": "2.6",
+    "parameter": "enclosure",
+    "text": "Overall height shall not exceed 90 inches to clear overhead busway.",
+    "quote": "Overall height shall not exceed 90 inches to clear overhead busway.",
+    "operator": "<=",
+    "value": 90,
+    "unit": "inches",
+    "value_text": "to clear overhead busway"
+   },
+   {
+    "section": "2.6",
+    "parameter": "enclosure",
+    "text": "Front and rear accessible, sections aligned at the rear.",
+    "quote": "Front and rear accessible, sections aligned at the rear.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": "Front and rear accessible, sections aligned at the rear"
+   },
+   {
+    "section": "2.6",
+    "parameter": "enclosure",
+    "text": "Finish: ANSI 61 light gray.",
+    "quote": "Finish: ANSI 61 light gray.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": "ANSI 61 light gray"
+   },
+   {
+    "section": "2.7",
+    "parameter": "listing",
+    "text": "Switchboards shall be listed and labeled to UL 891.",
+    "quote": "Switchboards shall be listed and labeled to UL 891.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": "listed and labeled to UL 891"
+   },
+   {
+    "section": "2.8",
+    "parameter": "seismic",
+    "text": "Switchboards shall be seismically certified to IBC 2021 with an importance factor Ip of 1.5, by shake-table testing.",
+    "quote": "Switchboards shall be seismically certified to IBC 2021 with an importance factor Ip of 1.5, by shake-table testing.",
+    "operator": "present",
+    "value": null,
+    "unit": null,
+    "value_text": "seismically certified to IBC 2021 with an importance factor Ip of 1.5, by shake-table testing"
+   },
+   {
+    "section": "3.1",
+    "parameter": "factory testing",
+    "text": "Witnessed factory acceptance test with owner's representative, 2 days minimum.",
+    "quote": "Witnessed factory acceptance test with owner's representative, 2 days minimum.",
+    "operator": ">=",
+    "value": 2,
+    "unit": "days",
+    "value_text": "minimum"
+   },
+   {
+    "section": "3.4",
+    "parameter": "training",
+    "text": "Provide 8 hours of on-site owner training.",
+    "quote": "Provide 8 hours of on-site owner training.",
+    "operator": "=",
+    "value": 8,
+    "unit": "hours",
+    "value_text": "on-site owner training"
+   }
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+  "case": "project_alpha",
+  "notes": "Hand-labelled answer key for the synthetic Project Alpha 480 V switchgear package. 'gap' = excluded or not mentioned (both are leveled the same way).",
+  "bid_leveling": {
+    "scope_csv": "data/project_alpha/scope_switchgear.csv",
+    "bids": ["data/project_alpha/bids/bid_crestpoint_switchgear.md", "data/project_alpha/bids/bid_northwind_power.md", "data/project_alpha/bids/bid_ridgeline_electric.md"],
+    "weeks_available": 40,
+    "budget": 1750000,
+    "expected_winner_contains": "Crestpoint",
+    "expected_base": {"bid_crestpoint_switchgear.md": 1689000, "bid_northwind_power.md": 1642000, "bid_ridgeline_electric.md": 1585000},
+    "expected_leveled": {"bid_crestpoint_switchgear.md": 1701800, "bid_northwind_power.md": 1744500, "bid_ridgeline_electric.md": 1789250},
+    "expected_meets_schedule": {"bid_crestpoint_switchgear.md": true, "bid_northwind_power.md": true, "bid_ridgeline_electric.md": false},
+    "expected_scope": {
+      "bid_northwind_power.md":    {"S01": "included", "S02": "included", "S03": "included", "S04": "included", "S05": "gap", "S06": "included", "S07": "optional_adder", "S08": "included", "S09": "included", "S10": "optional_adder"},
+      "bid_ridgeline_electric.md": {"S01": "included", "S02": "included", "S03": "gap", "S04": "included", "S05": "included", "S06": "gap", "S07": "gap", "S08": "gap", "S09": "included", "S10": "gap"},
+      "bid_crestpoint_switchgear.md": {"S01": "included", "S02": "included", "S03": "included", "S04": "included", "S05": "included", "S06": "included", "S07": "included", "S08": "optional_adder", "S09": "included", "S10": "included"}
+    },
+    "expected_high_risk_qualifications": {
+      "bid_northwind_power.md": ["escalation"],
+      "bid_crestpoint_switchgear.md": ["liquidated damages"]
+    }
+  },
+  "spec_compliance": {
+    "spec": "data/project_alpha/spec_26_24_13_switchboards.md",
+    "submittals": ["data/project_alpha/submittals/crestpoint_swgr_product_data.md"],
+    "expected_action": "Revise and Resubmit",
+    "expected_by_section": {
+      "1.7.A": "complies", "2.2.A": "complies", "2.2.B": "complies", "2.2.C": "deviates", "2.2.D": "complies",
+      "2.3.A": "deviates", "2.3.B": "complies", "2.3.C": "complies",
+      "2.4.A": "complies", "2.4.B": "complies", "2.4.C": "complies",
+      "2.5.A": "deviates", "2.5.B": "complies",
+      "2.6.A": "complies", "2.6.B": "deviates", "2.6.C": "deviates", "2.6.D": "complies",
+      "2.7.A": "complies", "2.8.A": "missing"
+    },
+    "optional_sections": {"3.1.A": "missing", "3.4.A": "missing"}
+  },
+  "delivery_risk": {
+    "schedule": "data/project_alpha/schedule.csv",
+    "pos": "data/project_alpha/purchase_orders.csv",
+    "as_of": "2026-12-03",
+    "expected_top3": ["UPS-1A", "CH-1", "TX-1"],
+    "expected_high_or_worse": ["UPS-1A", "CH-1", "TX-1", "ATS-1", "GEN-1"],
+    "expected_unlinked": ["FACP-1"]
+  }
+}

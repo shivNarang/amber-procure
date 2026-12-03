@@ -1,0 +1,19 @@
+FROSTLINE MECHANICAL EQUIPMENT (fictional company - sample data)
+Quote FM-55102    Date 24 Nov 2026    Project: Project Beta Colocation Facility - Chillers
+
+We propose to furnish two (2) FL-AC500 (fictional model) air-cooled screw chillers, tagged CH-1 and CH-2,
+nominal 500 tons each, with BACnet/IP communication card, as follows:
+
+  Two chillers with controls and BACnet/IP card ............. included
+  Factory startup services ................................... $18,000 (included)
+  Freight to jobsite ......................................... $9,500 (included)
+  NET PRICE, ITEMS ABOVE ..................................... $1,240,000
+
+Options (add to net price if selected):
+  Option A - Sound attenuation package ....................... add $36,000
+  Option B - Extended 5-year compressor warranty (parts and labor) ... add $28,000
+  Option C - Witnessed factory performance test .............. add $15,000
+
+Shipping: 22-24 weeks after release.
+Terms: Net 30. Quote valid through 31 December 2026.
+Note: Prices are subject to adjustment for any new tariffs or duties imposed after quote date.
