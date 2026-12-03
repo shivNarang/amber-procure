@@ -1,0 +1,17 @@
+{
+ "model": "qwen3:8b",
+ "response": {
+  "results": [
+   {
+    "req_id": "R12",
+    "status": "complies",
+    "submittal_doc_id": "frostline_chiller_submittal.txt",
+    "submittal_quote": " PERFORMANCE DATA (AHRI 550/590 conditions: 95 F ambient, 44 F leaving water)",
+    "submitted_value": 1,
+    "submitted_unit": "unit",
+    "submitted_text": "AHRI 550/590 conditions",
+    "explanation": "The submittal explicitly states that the performance data is provided under AHRI 550/590 conditions, which complies with the requirement for a witnessed factory performance test per AHRI 550/590 for one unit."
+   }
+  ]
+ }
+}

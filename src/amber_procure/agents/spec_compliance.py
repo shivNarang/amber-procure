@@ -68,6 +68,11 @@ Rules:
 - A requirement is "missing" only if nothing in the submittal addresses it; do not mark "complies" without evidence.
 Return JSON only."""
 
+RECHECK_SYSTEM = CHECK_SYSTEM + """
+This is a second check of requirements whose evidence was not found the first time. Read every line of the
+submittal again. If you find evidence, copy that exact line as "submittal_quote". If nothing addresses the
+requirement, answer "missing". Never quote the specification."""
+
 CHECK_USER = """REQUIREMENTS:
 {reqs}
 
@@ -102,6 +107,29 @@ def section_of(spec: Document, ref: SourceRef) -> Optional[str]:
     return None
 
 
+def article_title(spec: Document, ref: SourceRef) -> str:
+    """Heading line of the article (e.g. '1.4 ACTION SUBMITTALS') the quote sits under."""
+    if not ref.verified or not ref.line:
+        return ""
+    lines = spec.pages[(ref.page or 1) - 1].splitlines()
+    for j in range(ref.line - 1, -1, -1):
+        if _ARTICLE.match(lines[j]):
+            return lines[j].strip()
+    return ""
+
+
+# Safety and code-compliance items are always critical, whatever the model labelled them.
+_CRITICAL = ("short-circuit", "short circuit", "sccr", "interrupting", "withstand", "kaic", "ul 891", "ul listed",
+             "listing", "listed", "seismic", "capacity", "ground fault")
+
+
+def _criticality(model_label: Optional[str], parameter: str, text: str) -> str:
+    blob = f"{parameter} {text}".lower()
+    if any(k in blob for k in _CRITICAL):
+        return "critical"
+    return model_label if model_label in ("critical", "major", "minor") else "major"
+
+
 def _extract_requirements(llm: LLM, spec: Document, flags: list[ReviewFlag]) -> list[Requirement]:
     reqs: list[Requirement] = []
     seen: set[str] = set()
@@ -115,6 +143,8 @@ def _extract_requirements(llm: LLM, spec: Document, flags: list[ReviewFlag]) -> 
                 flags.append(ReviewFlag(code="unverified_requirement", severity="info", refs=[ref],
                                         message=f"Dropped requirement not found verbatim in spec: {r.get('parameter')}"))
                 continue
+            if "SUBMITTAL" in article_title(spec, ref).upper():
+                continue  # list of documents to send, not a product requirement
             key = (ref.locator, (r.get("parameter") or "").lower())
             if str(key) in seen:
                 continue
@@ -126,7 +156,7 @@ def _extract_requirements(llm: LLM, spec: Document, flags: list[ReviewFlag]) -> 
                 req_id=f"R{len(reqs) + 1:02d}", section=section_of(spec, ref) or r.get("section") or ref.locator,
                 parameter=r.get("parameter") or "requirement", text=r.get("text") or quote, operator=op,
                 value=value, unit=r.get("unit"), value_text=r.get("value_text"),
-                criticality=r.get("criticality") if r.get("criticality") in ("critical", "major", "minor") else "major",
+                criticality=_criticality(r.get("criticality"), r.get("parameter") or "", r.get("text") or quote),
                 refs=[ref],
             ))
     return reqs
@@ -160,6 +190,20 @@ def _check(llm: LLM, reqs: list[Requirement], subs: list[Document], flags: list[
         data = llm.json(CHECK_SYSTEM, CHECK_USER.format(reqs="\n".join(map(_req_line, batch)), docs=docs_txt))
         for a in data.get("results", []) if isinstance(data, dict) else []:
             answers[str(a.get("req_id"))] = a
+
+    # Second, focused pass: claims of complies/deviates whose evidence is not in the submittal.
+    def _supported(a: dict[str, Any]) -> bool:
+        q = a.get("submittal_quote") or ""
+        return bool(q) and any(d.locate(q) for d in subs)
+
+    todo = [r for r in reqs if answers.get(r.req_id, {}).get("status") in ("complies", "deviates", None)
+            and not _supported(answers.get(r.req_id, {}))]
+    if todo:
+        data = llm.json(RECHECK_SYSTEM, CHECK_USER.format(reqs="\n".join(map(_req_line, todo)), docs=docs_txt))
+        for a in data.get("results", []) if isinstance(data, dict) else []:
+            rid = str(a.get("req_id"))
+            if a.get("status") == "missing" or _supported(a):
+                answers[rid] = {**a, "explanation": "[second pass] " + (a.get("explanation") or "")}
 
     items: list[ComplianceItem] = []
     for r in reqs:

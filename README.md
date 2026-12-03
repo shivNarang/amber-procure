@@ -102,7 +102,7 @@ to check that nothing is tuned to one example. The model is `qwen3:8b`, running 
 | Problems caught (deviation + missing recall) · precision | 83% · 100% | 100% · 83% |
 | Correct submittal action | ✅ Revise & Resubmit | ✅ Revise & Resubmit |
 | **Delivery risk:** top-3 risks · high-risk precision / recall | ✅ · 100% / 100% | n/a |
-| **Citations verified against source** | 100% (83/83) | 100% (38/38) |
+| **Citations verified against source** | 100% (78/78) | 100% (39/39) |
 
 Remaining misses are judgment calls the answer key resolves strictly: "front accessible, rear against wall" against
 "front and rear accessible"; and a factory-installed low-ambient kit against "no field-installed equipment".

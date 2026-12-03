@@ -205,3 +205,12 @@ def test_section_numbers_from_spec_position():
     assert section_of(spec, spec.locate("not less than 100 kA RMS symmetrical")) == "2.2.C"
     assert section_of(spec, spec.locate("Manufacturer's warranty: 5 years")) == "1.7.A"
     assert section_of(spec, spec.locate("importance factor Ip of 1.5")) == "2.8.A"
+
+
+def test_criticality_and_submittal_list_filter():
+    from amber_procure.agents.spec_compliance import _criticality, article_title
+    assert _criticality("major", "Short-circuit current rating", "100 kA") == "critical"
+    assert _criticality("minor", "Finish", "ANSI 61 gray") == "minor"
+    spec = load_document(D / "spec_26_24_13_switchboards.md")
+    assert "SUBMITTALS" in article_title(spec, spec.locate("Shop drawings: front elevations"))
+    assert article_title(spec, spec.locate("not less than 100 kA")).startswith("2.2")

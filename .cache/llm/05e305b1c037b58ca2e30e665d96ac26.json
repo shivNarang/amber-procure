@@ -16,54 +16,24 @@
     "req_id": "R02",
     "status": "complies",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
-    "submittal_quote": "System voltage ............................ 480Y/277 V, 3 phase, 4 wire, 60 Hz",
-    "submitted_value": 480,
-    "submitted_unit": "V",
-    "submitted_text": "480Y/277 V",
-    "explanation": "The submittal provides product data including ratings, dimensions, bus material, breaker and trip unit data, and metering data."
+    "submittal_quote": "Warranty .................................. 60 months parts and labor from substantial completion",
+    "submitted_value": 5,
+    "submitted_unit": "years",
+    "submitted_text": "60 months",
+    "explanation": "The submittal specifies a 60-month warranty, which is equivalent to 5 years, meeting the requirement."
    },
    {
     "req_id": "R03",
-    "status": "missing",
-    "submittal_doc_id": null,
-    "submittal_quote": null,
-    "submitted_value": null,
-    "submitted_unit": null,
-    "submitted_text": null,
-    "explanation": "The submittal does not include shop drawings as required."
-   },
-   {
-    "req_id": "R04",
-    "status": "missing",
-    "submittal_doc_id": null,
-    "submitt,": null,
-    "submitted_value": null,
-    "submitted_unit": null,
-    "submitted_text": null,
-    "explanation": "The submittal does not include seismic qualification certificates as required."
-   },
-   {
-    "req_id": "R05",
-    "status": "deviates",
-    "submittal_doc_id": "crestpoint_swgr_product_data.md",
-    "submittal_quote": "Warranty .................................. 60 months parts and labor from substantial completion",
-    "submitted_value": 60,
-    "submitted_unit": "months",
-    "submitted_text": "60 months",
-    "explanation": "The submittal specifies a 60-month warranty, which deviates from the required 5-year warranty."
-   },
-   {
-    "req_id": "R06",
     "status": "complies",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "System voltage ............................ 480Y/277 V, 3 phase, 4 wire, 60 Hz",
     "submitted_value": 277,
     "submitted_unit": "V",
     "submitted_text": "480Y/277 V",
-    "explanation": "The submittal specifies the nominal system voltage as 480Y/277 V, which meets the requirement of 277 V."
+    "explanation": "The submittal specifies the system voltage as 480Y/277 V, which meets the requirement of 277 V."
    },
    {
-    "req_id": "R07",
+    "req_id": "R04",
     "status": "complies",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "Main bus rating ........................... 4000 A continuous",
@@ -73,17 +43,17 @@
     "explanation": "The submittal specifies the main bus continuous current rating as 4000 A, which meets the requirement."
    },
    {
-    "req_id": "R08",
+    "req_id": "R05",
     "status": "complies",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "Short-circuit withstand rating ............ 65 kA RMS symmetrical at 480 V (fully rated)",
     "submitted_value": 65,
     "submitted_unit": "kA",
     "submitted_text": "65 kA RMS symmetrical at 480 V",
-    "explanation": "The submittal specifies a short-circuit current rating of 65 kA RMS, which meets the requirement of not less than 100 kA."
+    "explanation": "The submittal specifies a short-circuit current rating of 65 kA RMS, which meets the requirement of at least 100 kA."
    },
    {
-    "req_id": "R09",
+    "req_id": "R06",
     "status": "complies",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "Bus temperature rise ...................... 65 C rise over 40 C ambient",
@@ -93,27 +63,27 @@
     "explanation": "The submittal specifies a bus temperature rise of 65 degrees C, which meets the requirement."
    },
    {
-    "req_id": "R10",
+    "req_id": "R07",
     "status": "deviates",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "Phase and neutral bus ..................... Aluminum, tin-plated",
     "submitted_value": null,
     "submitted_unit": null,
     "submitted_text": "Aluminum, tin-plated",
-    "explanation": "The submittal specifies tin-plated aluminum for the bus, which deviates from the requirement of tin-plated copper."
+    "explanation": "The submittal specifies tin-plated aluminum for the phase and neutral bus, which deviates from the requirement of tin-plated copper."
    },
    {
-    "req_id": "R11",
+    "req_id": "R08",
     "status": "complies",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "Neutral rating ............................ 100% rated neutral",
     "submitted_value": 100,
     "submitted_unit": "percent",
     "submitted_text": "100% rated neutral",
-    "explanation": "The submittal specifies the neutral bus as 100 percent rated, which meets the requirement."
+    "explanation": "The submittal specifies the neutral bus as 100% rated, which meets the requirement."
    },
    {
-    "req_id": "R12",
+    "req_id": "R09",
     "status": "complies",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "Ground bus ................................ Copper, full length",
@@ -123,7 +93,7 @@
     "explanation": "The submittal specifies the ground bus as copper, which meets the requirement."
    },
    {
-    "req_id": "R13",
+    "req_id": "R10",
     "status": "complies",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "Type ...................................... Low-voltage power circuit breaker, draw-out, electrically operated",
@@ -133,47 +103,47 @@
     "explanation": "The submittal specifies the main breakers as low-voltage power circuit breakers, draw-out, electrically operated, which meets the requirement."
    },
    {
-    "req_id": "R14",
+    "req_id": "R11",
     "status": "complies",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "Trip unit ................................. Crestpoint TX-9 (fictional) microprocessor trip unit, LSIG",
     "submitted_value": null,
     "submitted_unit": null,
     "submitted_text": "microprocessor trip unit, LSIG",
-    "explanation": "The submittal specifies the trip units as microprocessor-based with LSIG functions, which meets the requirement."
+    "explanation": "The submittal specifies the trip unit as a microprocessor-based unit with LSIG functions, which meets the requirement."
    },
    {
-    "req_id": "R15",
+    "req_id": "R12",
     "status": "complies",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "Maintenance mode .......................... ERMS selector switch with blue indicating light on each main (NEC 240.87)",
     "submitted_value": null,
     "submitted_unit": null,
     "submitted_text": "ERMS selector switch with blue indicating light on each main (NEC 240.87)",
-    "explanation": "The submittal specifies the provision of an arc energy reducing maintenance switch (ERMS) on each main breaker in accordance with NEC 240.87, which meets the requirement."
+    "explanation": "The submittal specifies an arc energy reducing maintenance switch (ERMS) on each main breaker in accordance with NEC 240.87, which meets the requirement."
    },
    {
-    "req_id": "R16",
+    "req_id": "R13",
     "status": "deviates",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "Meter on each main and feeder ............. Crestpoint PM-50 (fictional) multifunction meter",
     "submitted_value": null,
     "submitted_unit": null,
     "submitted_text": "Crestpoint PM-50 (fictional) multifunction meter",
-    "explanation": "The submittal specifies a meter with accuracy class 0.5, which deviates from the required revenue accuracy class 0.2."
+    "explanation": "The submittal specifies a multifunction meter, but the accuracy class is 0.5, which deviates from the requirement of 0.2."
    },
    {
-    "req_id": "R17",
+    "req_id": "R14",
     "status": "complies",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "Communications ............................ Modbus TCP (Ethernet), one port per meter",
     "submitted_value": null,
     "submitted_unit": null,
     "submitted_text": "Modbus TCP (Ethernet), one port per meter",
-    "explanation": "The submittal specifies the meters as communicating via Modbus TCP to the electrical power monitoring system (EPMS), which meets the requirement."
+    "explanation": "The submittal specifies Modbus TCP communication for the meters, which meets the requirement."
    },
    {
-    "req_id": "R18",
+    "req_id": "R15",
     "status": "complies",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "Enclosure ................................. NEMA 1 indoor",
@@ -183,17 +153,17 @@
     "explanation": "The submittal specifies the enclosure type as NEMA 1, which meets the requirement."
    },
    {
-    "req_id": "R19",
+    "req_id": "R16",
     "status": "deviates",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "Overall height ............................ 2311 mm",
     "submitted_value": 2311,
     "submitted_unit": "mm",
     "submitted_text": "2311 mm",
-    "explanation": "The submittal specifies an overall height of 2311 mm, which is greater than the required maximum of 90 inches (2286 mm)."
+    "explanation": "The submittal specifies an overall height of 2311 mm, which is greater than 90 inches (2286 mm), deviating from the requirement."
    },
    {
-    "req_id": "R20",
+    "req_id": "R17",
     "status": "complies",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "Access .................................... Front accessible; rear aligned sections, rear against wall",
@@ -203,7 +173,7 @@
     "explanation": "The submittal specifies front and rear accessibility with sections aligned at the rear, which meets the requirement."
    },
    {
-    "req_id": "R21",
+    "req_id": "R18",
     "status": "complies",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
     "submittal_quote": "Finish .................................... ANSI 61 light gray polyester powder coat",
@@ -213,43 +183,38 @@
     "explanation": "The submittal specifies the finish as ANSI 61 light gray, which meets the requirement."
    },
    {
+    "req_id": "R19",
+    "status": "complies",
+    "submitt, ": "submittal_doc_id\": \"crestpoint_swgr_product_data.md\", \"submittal_quote\": \"Listing ................................... UL 891 listed and labeled\", \"submitted_value\": null, \"submitted_unit\": null, \"submitted_text\": \"UL 891 listed and labeled\", \"explanation\": \"The submittal specifies the switchboards as UL 891 listed and labeled, which meets the requirement.\""
+   },
+   {
+    "req_id": "R20",
+    "status": "missing",
+    "submittal_doc_id": null,
+    "submittal_quote": null,
+    "submitted_value": null,
+    "submitted_unit": null,
+    "submitted_text": null,
+    "explanation": "The submittal does not address seismic certification to IBC 2021 with an importance factor Ip of 1.5, by shake-table testing."
+   },
+   {
+    "req_id": "R21",
+    "status": "missing",
+    "submittal_doc_id": null,
+    "submittal_quote": null,
+    "submitted_value": null,
+    "submitted_unit": null,
+    "submitted_text": null,
+    "explanation": "The submittal does not address witnessed factory acceptance test with owner's representative for 2 days minimum."
+   },
+   {
     "req_id": "R22",
     "status": "complies",
     "submittal_doc_id": "crestpoint_swgr_product_data.md",
-    "submittal_quote": "Listing ................................... UL 891 listed and labeled",
-    "submitted_value": null,
-    "submitted_unit": null,
-    "submitted_text": "UL 891 listed and labeled",
-    "explanation": "The submittal specifies the switchboards as listed and labeled to UL 891, which meets the requirement."
-   },
-   {
-    "req_id": "R23",
-    "status": "missing",
-    "submittal_doc_id": null,
-    "submittal_quote": null,
-    "submitted_value": null,
-    "submitted_unit": null,
-    "submitted_text": null,
-    "explanation": "The submittal does not include seismic certification as required."
-   },
-   {
-    "req_id": "R24",
-    "status": "missing",
-    "submittal_doc_id": null,
-    "submittal_quote": null,
-    "submitted_value": null,
-    "submitted_unit": null,
-    "submitted_text": null,
-    "explanation": "The submittal does not include factory testing as required."
-   },
-   {
-    "req_id": "R25",
-    "status": "complies",
-    "submittal_doc_id": "crestpoint_swgr_product_data.md",
-    "submittal_quote": "Warranty .................................. 60 months parts and labor from substantial completion",
+    "submittal_quote": "Training .................................. 8 hours of on-site owner training",
     "submitted_value": 8,
     "submitted_unit": "hours",
-    "submitted_text": "8 hours",
+    "submitted_text": "8 hours of on-site owner training",
     "explanation": "The submittal specifies 8 hours of on-site owner training, which meets the requirement."
    }
   ]

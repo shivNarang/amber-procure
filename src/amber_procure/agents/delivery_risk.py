@@ -150,11 +150,16 @@ def assess_delivery_risk(schedule_path: str, po_path: str, as_of: Optional[str] 
         elif worst_slack is not None and worst_slack < 0:
             score = 50 + min(15, -worst_slack // 3)
             drivers.insert(0, f"On time on the expected date ({slack} days margin) but late in the pessimistic case")
+            actions.append("Ask the vendor to confirm the ship date and factory test date in writing")
+            if critical:
+                actions.append("Agree a fallback sequence with the superintendent in case the date slips")
         elif slack < 14:
             score = 35
             drivers.insert(0, f"Only {slack} days of margin")
+            actions.insert(0, "Confirm the ship date with the vendor every two weeks")
         else:
             score = 10
+            drivers.insert(0, f"On track: {slack} days of margin before the need-on-site date")
         if slack is not None and slack < 0 and tf is not None and not critical and -slack <= tf:
             score -= 20
             drivers.append(f"Delay would consume {-slack} of {tf} days of float (not yet on the critical path)")

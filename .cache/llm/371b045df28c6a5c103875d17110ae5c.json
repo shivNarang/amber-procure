@@ -1,0 +1,27 @@
+{
+ "model": "qwen3:8b",
+ "response": {
+  "results": [
+   {
+    "req_id": "R19",
+    "status": "complies",
+    "submittal_doc_id": "crestpoint_swgr_product_data.md",
+    "submittal_quote": "Listing ................................... UL 891 listed and labeled",
+    "submitted_value": null,
+    "submitted_unit": null,
+    "submitted_text": "UL 891 listed and labeled",
+    "explanation": "The submittal explicitly states that the switchboards are UL 891 listed and labeled."
+   },
+   {
+    "req_id": "R22",
+    "status": "missing",
+    "submittal_doc_id": null,
+    "submittal_quote": null,
+    "submitted_value": null,
+    "submitted_unit": null,
+    "submitted_text": null,
+    "explanation": "The submittal does not provide any information regarding owner training."
+   }
+  ]
+ }
+}
