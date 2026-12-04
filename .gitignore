@@ -15,3 +15,5 @@ runs/
 eval/results/
 .DS_Store
 .vscode/
+video/
+devpost-images/

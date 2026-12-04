@@ -60,8 +60,14 @@ def show_bids(r: dict) -> None:
         for c in b["scope"]:
             if c["status"] != "included":
                 q = next((rf for rf in c["refs"] if rf["doc_id"] == b["doc_id"]), None)
-                cite = f'  {DIM}[{q["doc_id"]} {q["locator"]}: "{q["quote"][:60]}"]{X}' if q else ""
-                print(f"  {b['vendor'][:22]:22} {c['scope_id']} {c['status']:15} +{c['adjustment'] or 0:>9,.0f}  {c['adjustment_basis'][:70]}{cite}")
+                cite = f'  {DIM}[{q["doc_id"]} {q["locator"]}]{X}' if q else ""
+                basis = c["adjustment_basis"]
+                if basis.startswith("PLUG"):
+                    n = basis.split("median of ")[1].split(" ")[0]
+                    basis = f"plug: median of {n} other bid price{'s' if n != '1' else ''}"
+                elif basis.startswith("UNKNOWN"):
+                    basis = "UNKNOWN: needs a price from the bidder"
+                print(f"  {b['vendor'][:22]:22} {c['scope_id']} {c['status']:15} +{c['adjustment'] or 0:>9,.0f}  {basis:34}{cite}")
     rec = res["recommendation"]
     print(f"\n{G}{B}Recommend: {rec['vendor']}  ({rec['leveled_total']:,.0f} leveled, confidence {rec['confidence']}){X}")
     for reason in rec["reasons"]:
